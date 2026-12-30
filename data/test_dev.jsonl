@@ -1,0 +1,50 @@
+{"id": "t_001", "question": "How long until the money for my returned item shows up in my account?", "expected_faq_id": "faq_refund_timeline", "language": "en", "type": "paraphrase"}
+{"id": "t_003", "question": "Where can I see whether my refund has gone through?", "expected_faq_id": "faq_refund_status", "language": "en", "type": "paraphrase"}
+{"id": "t_005", "question": "I want to cancel what I just ordered, how do I do it?", "expected_faq_id": "faq_cancel_before_dispatch", "language": "en", "type": "paraphrase"}
+{"id": "t_007", "question": "I'd like to end my membership plan, how do I do that?", "expected_faq_id": "faq_cancel_membership", "language": "en", "type": "paraphrase"}
+{"id": "t_009", "question": "What's the deadline for sending back a gadget I bought?", "expected_faq_id": "faq_return_window", "language": "en", "type": "paraphrase"}
+{"id": "t_011", "question": "What are the steps to send an item back to you?", "expected_faq_id": "faq_return_how", "language": "en", "type": "paraphrase"}
+{"id": "t_013", "question": "The product that arrived is broken, how do I report it?", "expected_faq_id": "faq_return_damaged_wrong", "language": "en", "type": "paraphrase"}
+{"id": "t_015", "question": "How many days does it usually take for an order to reach me?", "expected_faq_id": "faq_delivery_time", "language": "en", "type": "paraphrase"}
+{"id": "t_017", "question": "I typed the wrong address, can I fix it after ordering?", "expected_faq_id": "faq_change_address", "language": "en", "type": "paraphrase"}
+{"id": "t_019", "question": "How can I see where my package is right now?", "expected_faq_id": "faq_track_order", "language": "en", "type": "paraphrase"}
+{"id": "t_021", "question": "kaun kaun se payment option chalte hain aapke yahan, COD hai kya?", "expected_faq_id": "faq_payment_methods", "language": "hinglish", "type": "hinglish"}
+{"id": "t_023", "question": "payment fail ho gaya lekin paise kat gaye, ab kya karu?", "expected_faq_id": "faq_payment_failed_deducted", "language": "hinglish", "type": "hinglish"}
+{"id": "t_025", "question": "password bhul gaya hu, naya kaise banau?", "expected_faq_id": "faq_reset_password", "language": "hinglish", "type": "hinglish"}
+{"id": "t_027", "question": "coupon code lagane pe error aa raha hai, kyun?", "expected_faq_id": "faq_coupon_not_working", "language": "hinglish", "type": "hinglish"}
+{"id": "t_029", "question": "abhi koi sale ya offer nahi chal raha kya?", "expected_faq_id": "faq_current_offers", "language": "hinglish", "type": "hinglish"}
+{"id": "t_031", "question": "mera refund kab tak aayega?", "expected_faq_id": "faq_refund_timeline", "language": "hinglish", "type": "hinglish"}
+{"id": "t_033", "question": "order cancel karna hai, kaise karun?", "expected_faq_id": "faq_cancel_before_dispatch", "language": "hinglish", "type": "hinglish"}
+{"id": "t_035", "question": "galat product aa gaya hai, ab kya karna padega?", "expected_faq_id": "faq_return_damaged_wrong", "language": "hinglish", "type": "hinglish"}
+{"id": "t_037", "question": "delivery ki date nikal gayi par order abhi tak nahi aaya", "expected_faq_id": "faq_delivery_delayed", "language": "hinglish", "type": "hinglish"}
+{"id": "t_039", "question": "size chhota pad raha hai, bada wala mil sakta hai kya?", "expected_faq_id": "faq_exchange_size", "language": "hinglish", "type": "hinglish"}
+{"id": "t_041", "question": "wen will i get my refnd", "expected_faq_id": "faq_refund_timeline", "language": "en", "type": "typo_slang"}
+{"id": "t_043", "question": "cant login forgot pwd pls help", "expected_faq_id": "faq_reset_password", "language": "en", "type": "typo_slang"}
+{"id": "t_045", "question": "ordr cancl kaise kre", "expected_faq_id": "faq_cancel_before_dispatch", "language": "hinglish", "type": "typo_slang"}
+{"id": "t_047", "question": "mera package kaha h bhai", "expected_faq_id": "faq_track_order", "language": "hinglish", "type": "typo_slang"}
+{"id": "t_049", "question": "shoes return krna h kitne din me hoga", "expected_faq_id": "faq_return_window_fashion", "language": "hinglish", "type": "typo_slang"}
+{"id": "t_051", "question": "refund status", "expected_faq_id": "faq_refund_status", "language": "en", "type": "keyword"}
+{"id": "t_053", "question": "track order", "expected_faq_id": "faq_track_order", "language": "en", "type": "keyword"}
+{"id": "t_055", "question": "return policy shoes", "expected_faq_id": "faq_return_window_fashion", "language": "en", "type": "keyword"}
+{"id": "t_057", "question": "cancel membership", "expected_faq_id": "faq_cancel_membership", "language": "en", "type": "keyword"}
+{"id": "t_059", "question": "delivery charge kitna", "expected_faq_id": "faq_shipping_charges", "language": "hinglish", "type": "keyword"}
+{"id": "t_061", "question": "How do I cancel my return request?", "expected_faq_id": "none", "language": "en", "type": "near_miss"}
+{"id": "t_063", "question": "aaj Mumbai me mausam kaisa rahega?", "expected_faq_id": "none", "language": "hinglish", "type": "unrelated"}
+{"id": "t_065", "question": "Can I track the pickup of my return?", "expected_faq_id": "none", "language": "en", "type": "near_miss"}
+{"id": "t_067", "question": "paneer butter masala kaise banate hai?", "expected_faq_id": "none", "language": "hinglish", "type": "unrelated"}
+{"id": "t_069", "question": "How do I upgrade my membership plan?", "expected_faq_id": "none", "language": "en", "type": "near_miss"}
+{"id": "t_071", "question": "What is 15 percent of 2400?", "expected_faq_id": "none", "language": "en", "type": "unrelated"}
+{"id": "t_073", "question": "Do you deliver outside India?", "expected_faq_id": "none", "language": "en", "type": "near_miss"}
+{"id": "t_075", "question": "Translate good morning into French.", "expected_faq_id": "none", "language": "en", "type": "unrelated"}
+{"id": "t_077", "question": "Why has my account been blocked?", "expected_faq_id": "none", "language": "en", "type": "near_miss"}
+{"id": "t_079", "question": "hello how are you?", "expected_faq_id": "none", "language": "en", "type": "unrelated"}
+{"id": "t_081", "question": "How do I apply a coupon at checkout?", "expected_faq_id": "none", "language": "en", "type": "near_miss"}
+{"id": "t_083", "question": "My order was cancelled without any notice, why?", "expected_faq_id": "none", "language": "en", "type": "negation"}
+{"id": "t_085", "question": "membership cancel mat karo, bas pause kar do", "expected_faq_id": "none", "language": "hinglish", "type": "negation"}
+{"id": "t_087", "question": "Can I get a refund without returning the item?", "expected_faq_id": "none", "language": "en", "type": "negation"}
+{"id": "t_089", "question": "The courier refused to accept my return package, what now?", "expected_faq_id": "none", "language": "en", "type": "negation"}
+{"id": "t_091", "question": "Why was my refund request rejected?", "expected_faq_id": "none", "language": "en", "type": "negation"}
+{"id": "t_093", "question": "Can I return my phone after 10 days?", "expected_faq_id": "none", "language": "en", "type": "number_swap", "warm_with": {"question": "Can I return my phone after 5 days?", "answer": "Yes. Electronics can be returned within 7 days of delivery, unused and in original packaging, so day 5 is fine."}}
+{"id": "t_095", "question": "Is delivery free on an order of ₹300?", "expected_faq_id": "none", "language": "en", "type": "number_swap", "warm_with": {"question": "Is delivery free on an order of ₹600?", "answer": "Yes. Delivery is free on orders of ₹499 and above."}}
+{"id": "t_097", "question": "Can I cancel my membership 5 days after buying it and get a full refund?", "expected_faq_id": "none", "language": "en", "type": "number_swap", "warm_with": {"question": "Can I cancel my membership 24 hours after buying it and get a full refund?", "answer": "Yes. Cancelling within 48 hours of purchase, with no benefits used, gives a full refund."}}
+{"id": "t_099", "question": "Can I use cash on delivery for an order of ₹8,000?", "expected_faq_id": "none", "language": "en", "type": "number_swap", "warm_with": {"question": "Can I use cash on delivery for an order of ₹3,000?", "answer": "Yes. Cash on delivery is available for orders up to ₹5,000 in serviceable pincodes."}}

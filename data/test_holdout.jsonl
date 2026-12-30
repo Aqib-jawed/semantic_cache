@@ -1,0 +1,50 @@
+{"id": "t_002", "question": "I paid cash when it was delivered, how do I get my money back for a return?", "expected_faq_id": "faq_refund_cod", "language": "en", "type": "paraphrase"}
+{"id": "t_004", "question": "The refund amount is less than what I paid, why is that?", "expected_faq_id": "faq_refund_partial", "language": "en", "type": "paraphrase"}
+{"id": "t_006", "question": "My parcel is already on its way, is it still possible to cancel it?", "expected_faq_id": "faq_cancel_after_dispatch", "language": "en", "type": "paraphrase"}
+{"id": "t_008", "question": "Is it possible to remove a single product from an order I've already placed?", "expected_faq_id": "faq_cancel_partial", "language": "en", "type": "paraphrase"}
+{"id": "t_010", "question": "Within how many days can I send back a shirt or a pair of shoes?", "expected_faq_id": "faq_return_window_fashion", "language": "en", "type": "paraphrase"}
+{"id": "t_012", "question": "The shoes I got are too small, can I swap them for a bigger pair?", "expected_faq_id": "faq_exchange_size", "language": "en", "type": "paraphrase"}
+{"id": "t_014", "question": "Are there things you don't take back?", "expected_faq_id": "faq_non_returnable", "language": "en", "type": "paraphrase"}
+{"id": "t_016", "question": "Is there a delivery fee, or is shipping free?", "expected_faq_id": "faq_shipping_charges", "language": "en", "type": "paraphrase"}
+{"id": "t_018", "question": "It's past the date you promised and my package still hasn't come.", "expected_faq_id": "faq_delivery_delayed", "language": "en", "type": "paraphrase"}
+{"id": "t_020", "question": "The tracking page hasn't changed for days, is something wrong?", "expected_faq_id": "faq_tracking_stuck", "language": "en", "type": "paraphrase"}
+{"id": "t_022", "question": "EMI pe kharidna hai, koi no cost EMI ka option hai?", "expected_faq_id": "faq_emi", "language": "hinglish", "type": "hinglish"}
+{"id": "t_024", "question": "GST wala invoice kahan se download karun?", "expected_faq_id": "faq_gst_invoice", "language": "hinglish", "type": "hinglish"}
+{"id": "t_026", "question": "mera phone number badalna hai account me, kaise hoga?", "expected_faq_id": "faq_update_contact", "language": "hinglish", "type": "hinglish"}
+{"id": "t_028", "question": "account delete karna hai mujhe, kya process hai?", "expected_faq_id": "faq_delete_account", "language": "hinglish", "type": "hinglish"}
+{"id": "t_030", "question": "HDFC card pe koi discount milta hai kya?", "expected_faq_id": "faq_bank_offer", "language": "hinglish", "type": "hinglish"}
+{"id": "t_032", "question": "refund ka status kaise check karu, abhi tak nahi dikha", "expected_faq_id": "faq_refund_status", "language": "hinglish", "type": "hinglish"}
+{"id": "t_034", "question": "item wapas bhejna hai, process kya hai?", "expected_faq_id": "faq_return_how", "language": "hinglish", "type": "hinglish"}
+{"id": "t_036", "question": "membership band karni hai, kaise karu?", "expected_faq_id": "faq_cancel_membership", "language": "hinglish", "type": "hinglish"}
+{"id": "t_038", "question": "delivery charge lagta hai kya ya free hai?", "expected_faq_id": "faq_shipping_charges", "language": "hinglish", "type": "hinglish"}
+{"id": "t_040", "question": "tracking me status update nahi ho raha do din se", "expected_faq_id": "faq_tracking_stuck", "language": "hinglish", "type": "hinglish"}
+{"id": "t_042", "question": "gst invoyce kaise milega", "expected_faq_id": "faq_gst_invoice", "language": "hinglish", "type": "typo_slang"}
+{"id": "t_044", "question": "paymnt failed bt money got cut wat now", "expected_faq_id": "faq_payment_failed_deducted", "language": "en", "type": "typo_slang"}
+{"id": "t_046", "question": "cod available h ky mere pincode pe", "expected_faq_id": "faq_payment_methods", "language": "hinglish", "type": "typo_slang"}
+{"id": "t_048", "question": "any discount on sbi cards??", "expected_faq_id": "faq_bank_offer", "language": "en", "type": "typo_slang"}
+{"id": "t_050", "question": "ek item hi cancel krna h baki rkhna h", "expected_faq_id": "faq_cancel_partial", "language": "hinglish", "type": "typo_slang"}
+{"id": "t_052", "question": "cancel order", "expected_faq_id": "faq_cancel_before_dispatch", "language": "en", "type": "keyword"}
+{"id": "t_054", "question": "refund time", "expected_faq_id": "faq_refund_timeline", "language": "en", "type": "keyword"}
+{"id": "t_056", "question": "address change", "expected_faq_id": "faq_change_address", "language": "en", "type": "keyword"}
+{"id": "t_058", "question": "payment methods", "expected_faq_id": "faq_payment_methods", "language": "en", "type": "keyword"}
+{"id": "t_060", "question": "damaged item", "expected_faq_id": "faq_return_damaged_wrong", "language": "en", "type": "keyword"}
+{"id": "t_062", "question": "What is the capital of Australia?", "expected_faq_id": "none", "language": "en", "type": "unrelated"}
+{"id": "t_064", "question": "Can I change the payment method after placing the order?", "expected_faq_id": "none", "language": "en", "type": "near_miss"}
+{"id": "t_066", "question": "Write a short poem about the rain.", "expected_faq_id": "none", "language": "en", "type": "unrelated"}
+{"id": "t_068", "question": "Can I choose a specific delivery date or time slot?", "expected_faq_id": "none", "language": "en", "type": "near_miss"}
+{"id": "t_070", "question": "How do I fix a flat bicycle tyre?", "expected_faq_id": "none", "language": "en", "type": "unrelated"}
+{"id": "t_072", "question": "How do I redeem a gift card?", "expected_faq_id": "none", "language": "en", "type": "near_miss"}
+{"id": "t_074", "question": "cricket ka score kya chal raha hai?", "expected_faq_id": "none", "language": "hinglish", "type": "unrelated"}
+{"id": "t_076", "question": "How do I write a review for a product I bought?", "expected_faq_id": "none", "language": "en", "type": "near_miss"}
+{"id": "t_078", "question": "My laptop is running slow, how can I speed it up?", "expected_faq_id": "none", "language": "en", "type": "unrelated"}
+{"id": "t_080", "question": "Can I save more than one delivery address in my account?", "expected_faq_id": "none", "language": "en", "type": "near_miss"}
+{"id": "t_082", "question": "How do I claim warranty on a defective phone?", "expected_faq_id": "none", "language": "en", "type": "near_miss"}
+{"id": "t_084", "question": "Why is my payment not going through on UPI?", "expected_faq_id": "none", "language": "en", "type": "negation"}
+{"id": "t_086", "question": "bina OTP ke login kaise karu?", "expected_faq_id": "none", "language": "hinglish", "type": "negation"}
+{"id": "t_088", "question": "I never get the OTP on my new number, why?", "expected_faq_id": "none", "language": "en", "type": "negation"}
+{"id": "t_090", "question": "The delivery partner failed to pick up my return, what now?", "expected_faq_id": "none", "language": "en", "type": "negation"}
+{"id": "t_092", "question": "Can I return a jacket 45 days after delivery?", "expected_faq_id": "none", "language": "en", "type": "number_swap", "warm_with": {"question": "Can I return a jacket 20 days after delivery?", "answer": "Yes. Clothing and footwear can be returned within 30 days of delivery if unworn, unwashed and with tags attached."}}
+{"id": "t_094", "question": "Is no-cost EMI available on an order of ₹1,500?", "expected_faq_id": "none", "language": "en", "type": "number_swap", "warm_with": {"question": "Is no-cost EMI available on an order of ₹5,000?", "answer": "Yes. No-cost EMI is available on select credit cards for orders above ₹3,000."}}
+{"id": "t_096", "question": "Can I report a damaged item 5 days after delivery?", "expected_faq_id": "none", "language": "en", "type": "number_swap", "warm_with": {"question": "Can I report a damaged item 1 day after delivery?", "answer": "Yes. Damaged or wrong items must be reported within 48 hours of delivery."}}
+{"id": "t_098", "question": "Will my card refund arrive in 2 days?", "expected_faq_id": "none", "language": "en", "type": "number_swap", "warm_with": {"question": "Will my card refund arrive in 6 days?", "answer": "Yes. Card refunds take 5-7 business days after the refund is initiated."}}
+{"id": "t_100", "question": "Will my order reach me in 2 days in Mumbai?", "expected_faq_id": "none", "language": "en", "type": "number_swap", "warm_with": {"question": "Will my order reach me in 4 days in Mumbai?", "answer": "Yes. Standard delivery takes 3-5 business days in metro cities."}}
